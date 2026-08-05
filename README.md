@@ -1,11 +1,11 @@
 <picture>
-  <img src="https://raw.githubusercontent.com/ZzmHUST/ZzmHUST/main/assets/quiet-machine.svg" alt="Zimo Zhou — a quiet robotics research interface" width="100%">
+  <img src="https://raw.githubusercontent.com/ZimoZhou127/ZimoZhou127/main/assets/quiet-machine.svg" alt="Zimo Zhou — a quiet robotics research interface" width="100%">
 </picture>
 
 <br>
 
 <pre>
-SYSTEM     ZIMO ZHOU / ZZMHUST
+SYSTEM       ZIMO ZHOU / ZIMOZHOU127
 AFFILIATION  ROBOTICS ENGINEERING · HUST
 STATE        LEARNING / TESTING / FORMING A RESEARCH DIRECTION
 </pre>
@@ -27,7 +27,7 @@ My current directions are working hypotheses rather than finished claims. I am l
 
 ### `/ research modules`
 
-> **[DEXTEROUS HAND EXPANSION / LEJU KUAVO](https://github.com/ZzmHUST/Dexterous-Hand-Expansion-for-Leju-Kuavo)**
+> **[DEXTEROUS HAND EXPANSION / LEJU KUAVO](https://github.com/ZimoZhou127/Dexterous-Hand-Expansion-for-Leju-Kuavo)**
 >
 > An experimental deployment package that makes the Kuavo S48 hand model controllable in MuJoCo and Gazebo. My work covers URDF joint and transmission changes, ROS control interfaces, gesture clients, and a small PyQt control interface.
 >
@@ -35,7 +35,7 @@ My current directions are working hypotheses rather than finished claims. I am l
 
 <br>
 
-> **[WALL-CLIMBING QUADRUPED](https://github.com/ZzmHUST/wall-climbing-quadruped)**
+> **[WALL-CLIMBING QUADRUPED](https://github.com/ZimoZhou127/wall-climbing-quadruped)**
 >
 > Embedded control code for a 12-DOF quadruped using active suction feet, an STM32F407 control board, and HTD-85H bus servos. Developed as a robotics project at HUST.
 >
