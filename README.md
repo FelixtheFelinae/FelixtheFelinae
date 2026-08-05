@@ -1,5 +1,5 @@
 <picture>
-  <img src="./assets/quiet-machine.svg" alt="Zimo Zhou — a quiet robotics research interface" width="100%">
+  <img src="https://raw.githubusercontent.com/ZzmHUST/ZzmHUST/main/assets/quiet-machine.svg" alt="Zimo Zhou — a quiet robotics research interface" width="100%">
 </picture>
 
 <br>
