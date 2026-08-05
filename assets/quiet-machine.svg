@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">Zimo Zhou — robotics research interface</title>
+  <desc id="desc">A quiet animated laboratory interface with a mechanical linkage, coordinate frame, point cloud, and research status.</desc>
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8ba0aa" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="scan-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fe0d2" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7fe0d2" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#7fe0d2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="field"><rect x="620" y="46" width="520" height="350" rx="2"/></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
+      .scan { animation: scan 9s linear infinite; }
+      .pulse { animation: pulse 3.8s ease-in-out infinite; transform-origin: center; }
+      .drift-a { animation: drift-a 12s ease-in-out infinite alternate; }
+      .drift-b { animation: drift-b 15s ease-in-out infinite alternate; }
+      .trace { stroke-dasharray: 6 11; animation: trace 8s linear infinite; }
+      .blink { animation: blink 5s steps(1, end) infinite; }
+      @keyframes scan { from { transform: translateY(-110px); } to { transform: translateY(430px); } }
+      @keyframes pulse { 0%, 100% { opacity: .35; transform: scale(.86); } 50% { opacity: 1; transform: scale(1.15); } }
+      @keyframes drift-a { from { transform: translate(-5px, 3px); } to { transform: translate(10px, -6px); } }
+      @keyframes drift-b { from { transform: translate(7px, -3px); } to { transform: translate(-8px, 8px); } }
+      @keyframes trace { to { stroke-dashoffset: -136; } }
+      @keyframes blink { 0%, 82%, 100% { opacity: 1; } 84%, 88% { opacity: .15; } }
+      @media (prefers-reduced-motion: reduce) {
+        .scan, .pulse, .drift-a, .drift-b, .trace, .blink { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="460" rx="12" fill="#0c1013"/>
+  <rect width="1200" height="460" rx="12" fill="url(#grid)"/>
+  <path d="M0 1H1200M0 459H1200" stroke="#a9bdc5" stroke-opacity="0.18"/>
+
+  <g opacity="0.75" class="mono" font-size="11" fill="#78909a">
+    <text x="52" y="45">ARCHIVE / 188053286</text>
+    <text x="52" y="66">NODE / WUHAN.CN</text>
+    <text x="1060" y="45">SYS 0.3</text>
+    <circle cx="1136" cy="41" r="4" fill="#76d4c5" class="pulse" filter="url(#soft-glow)"/>
+  </g>
+
+  <g transform="translate(52 150)">
+    <text class="sans" x="0" y="0" fill="#d5dde0" font-size="58" font-weight="520" letter-spacing="-2">ZIMO ZHOU</text>
+    <text class="mono" x="3" y="38" fill="#7fe0d2" font-size="13" letter-spacing="2.1">ROBOTICS ENGINEERING / UNDERGRADUATE</text>
+    <path d="M3 69H490" stroke="#9eb0b7" stroke-opacity="0.25"/>
+    <text class="sans" x="3" y="109" fill="#9dabb0" font-size="17">bodies · contact · incomplete observations</text>
+  </g>
+
+  <g class="mono" font-size="11" fill="#73858c">
+    <text x="55" y="380">CONTROL STATE</text>
+    <text x="55" y="403" fill="#b9c5c9">PROVISIONAL / LEARNING / ONLINE</text>
+    <rect x="55" y="419" width="402" height="2" fill="#293338"/>
+    <rect x="55" y="419" width="168" height="2" fill="#76d4c5" opacity="0.72"/>
+    <text x="468" y="423">t →</text>
+  </g>
+
+  <g clip-path="url(#field)">
+    <rect x="620" y="46" width="520" height="350" fill="#10161a" fill-opacity="0.48" stroke="#8499a1" stroke-opacity="0.16"/>
+    <path d="M620 110H1140M620 180H1140M620 250H1140M620 320H1140" stroke="#8ba0aa" stroke-opacity="0.06"/>
+    <path d="M690 46V396M780 46V396M870 46V396M960 46V396M1050 46V396" stroke="#8ba0aa" stroke-opacity="0.05"/>
+
+    <g class="drift-a" fill="#87b7be" opacity="0.46">
+      <circle cx="674" cy="116" r="2"/><circle cx="701" cy="143" r="1.5"/><circle cx="730" cy="102" r="2"/>
+      <circle cx="758" cy="160" r="1"/><circle cx="809" cy="113" r="1.5"/><circle cx="845" cy="156" r="2"/>
+      <circle cx="889" cy="94" r="1"/><circle cx="934" cy="131" r="2"/><circle cx="1011" cy="109" r="1.5"/>
+      <circle cx="1082" cy="151" r="2"/><circle cx="1113" cy="91" r="1"/>
+    </g>
+    <g class="drift-b" fill="#6f8f98" opacity="0.38">
+      <circle cx="655" cy="286" r="1.5"/><circle cx="709" cy="323" r="2"/><circle cx="771" cy="278" r="1"/>
+      <circle cx="830" cy="341" r="1.5"/><circle cx="902" cy="301" r="2"/><circle cx="975" cy="350" r="1"/>
+      <circle cx="1033" cy="285" r="1.5"/><circle cx="1098" cy="327" r="2"/>
+    </g>
+
+    <path d="M680 300 C730 236 748 276 792 216 S880 173 918 221 S995 285 1092 151" fill="none" stroke="#76d4c5" stroke-opacity="0.42" stroke-width="1.2" class="trace"/>
+    <path d="M681 300 L756 265 L817 205 L901 225 L974 174 L1054 193" fill="none" stroke="#b1bec2" stroke-opacity="0.42" stroke-width="5"/>
+    <g fill="#11171a" stroke="#b8c5c9" stroke-opacity="0.8">
+      <circle cx="681" cy="300" r="13"/><circle cx="756" cy="265" r="10"/><circle cx="817" cy="205" r="9"/>
+      <circle cx="901" cy="225" r="8"/><circle cx="974" cy="174" r="7"/><circle cx="1054" cy="193" r="6"/>
+    </g>
+    <circle cx="1054" cy="193" r="16" fill="none" stroke="#76d4c5" stroke-opacity="0.35" class="pulse"/>
+
+    <g transform="translate(681 300)" stroke-width="1.5" class="mono" font-size="9">
+      <path d="M0 0H48" stroke="#b86666"/><path d="M0 0V-48" stroke="#76d4c5"/><path d="M0 0L-25 22" stroke="#6f8fc4"/>
+      <text x="52" y="4" fill="#b86666">x</text><text x="-3" y="-54" fill="#76d4c5">z</text><text x="-35" y="31" fill="#6f8fc4">y</text>
+    </g>
+
+    <rect x="620" y="-15" width="520" height="92" fill="url(#scan-fade)" class="scan"/>
+  </g>
+
+  <g class="mono" font-size="10" fill="#70828a">
+    <text x="633" y="419">SE(3) / CONTACT FIELD / OBSERVATION PARTIAL</text>
+    <text x="1089" y="419" class="blink">REC</text>
+    <circle cx="1078" cy="416" r="3" fill="#9b5353" class="blink"/>
+  </g>
+</svg>

@@ -1,41 +1,63 @@
-# Zimo Zhou · ZzmHUST
+<picture>
+  <img src="./assets/quiet-machine.svg" alt="Zimo Zhou — a quiet robotics research interface" width="100%">
+</picture>
 
-*Robotics Engineering undergraduate at Huazhong University of Science and Technology.*
+<br>
+
+<pre>
+SYSTEM     ZIMO ZHOU / ZZMHUST
+AFFILIATION  ROBOTICS ENGINEERING · HUST
+STATE        LEARNING / TESTING / FORMING A RESEARCH DIRECTION
+</pre>
 
 I study how robots coordinate bodies, contact, and incomplete observations.
 
----
-
-### current signals
-
-- humanoid whole-body control and teleoperation
-- visuo-tactile perception and 6D object pose estimation
-- in-hand manipulation under partial and uncertain observations
-- simulation, embedded control, and the transfer to physical systems
-
-These are working directions rather than finished claims. I am currently looking for a precise research question within them, with the longer-term aim of pursuing a PhD in robotics.
-
-### selected work
-
-**[Dexterous Hand Expansion for Leju Kuavo](https://github.com/ZzmHUST/Dexterous-Hand-Expansion-for-Leju-Kuavo)**
-
-An experimental deployment package that makes the Kuavo S48 hand model controllable in MuJoCo and Gazebo. My work covers URDF joint and transmission changes, ROS control interfaces, gesture clients, and a small PyQt control interface.
-
-`status — experimental`
-
-**[Wall-climbing Quadruped](https://github.com/ZzmHUST/wall-climbing-quadruped)**
-
-Embedded control code for a 12-DOF quadruped using active suction feet, an STM32F407 control board, and HTD-85H bus servos. Developed as a robotics project at HUST.
-
-`status — project record`
-
-### tools in use
-
-- `simulation` — MuJoCo, Gazebo, URDF
-- `robot software` — ROS, Python, CMake
-- `embedded systems` — C, STM32
-- `environment` — Linux, Git
+My current directions are working hypotheses rather than finished claims. I am looking for a precise research question within them, with the longer-term aim of pursuing a PhD in robotics.
 
 ---
 
-<sub>This page is a working document. The systems, questions, and research directions here will change as the experiments become more specific.</sub>
+### `/ current trajectory`
+
+```text
+01  humanoid whole-body control + teleoperation
+02  visuo-tactile perception + 6D object pose estimation
+03  in-hand manipulation under partial and uncertain observations
+04  simulation + embedded control → physical systems
+```
+
+### `/ research modules`
+
+> **[DEXTEROUS HAND EXPANSION / LEJU KUAVO](https://github.com/ZzmHUST/Dexterous-Hand-Expansion-for-Leju-Kuavo)**
+>
+> An experimental deployment package that makes the Kuavo S48 hand model controllable in MuJoCo and Gazebo. My work covers URDF joint and transmission changes, ROS control interfaces, gesture clients, and a small PyQt control interface.
+>
+> `EXPERIMENTAL` · `SIMULATION / CONTROL`
+
+<br>
+
+> **[WALL-CLIMBING QUADRUPED](https://github.com/ZzmHUST/wall-climbing-quadruped)**
+>
+> Embedded control code for a 12-DOF quadruped using active suction feet, an STM32F407 control board, and HTD-85H bus servos. Developed as a robotics project at HUST.
+>
+> `PROJECT RECORD` · `EMBEDDED / CONTACT`
+
+### `/ instrumentation`
+
+| channel | components |
+| :--- | :--- |
+| `SIMULATION` | MuJoCo · Gazebo · URDF |
+| `ROBOT SOFTWARE` | ROS · Python · CMake |
+| `EMBEDDED` | C · STM32 |
+| `ENVIRONMENT` | Linux · Git |
+
+<details>
+<summary><code>open system note</code></summary>
+<br>
+
+The systems, questions, and research directions documented here are provisional. This interface changes when the experiments become more specific.
+
+</details>
+
+<br>
+
+<p align="right"><sub>QUIET SYSTEM / ONLINE<br>WUHAN, CN</sub></p>
